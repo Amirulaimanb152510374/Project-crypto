@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Personal/private documents
+*Peer_Rating*
+
+# VS Code settings
+.vscode/
+
+# Git installation folder
+/Git/
